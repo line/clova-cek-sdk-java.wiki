@@ -48,7 +48,7 @@ Edit the JSON of `API Gateway AWS Proxy` template.
 | `.body` | CEK Request |
 | `.headers.Content-Type` | `application/json;charset=utf-8` |
 | `.httpMethod` | `POST` |
-| `.path` | `/` (=`cek.api-path`) | 
+| `.path` | `/` (=`${cek.api-path}`) | 
 
 The JSON of CEK Request is obtained as follows.
 
