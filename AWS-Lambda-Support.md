@@ -52,9 +52,9 @@ Edit the JSON of `API Gateway AWS Proxy` template.
 
 The JSON of CEK Request is obtained as follows.
 
-1. In the Clova Developer Center, access [Dialogue model] -> [Test]
+1. In the Clova Developer Center, access `対話モデル`(means `Dialogue model`) -> `テスト`(means `Test`)
 1. Run test
-1. Copy `JSON of a service request`
+1. Copy `JSONのサービスリクエスト`(means `JSON of a service request`)
 1. Format it by `jq` command. Here is an example of Mac OS command.
 ```bash
 $ pbpaste | jq -c ". | @json" | pbcopy
