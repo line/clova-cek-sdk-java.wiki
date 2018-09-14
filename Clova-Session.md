@@ -24,4 +24,4 @@ CEKResponse handleUpdateOrder(SessionHolder sessionHolder,
 ```
 
 `SessionHolder` can be obtained with handler arguments. Its attribute value is also the same.
-By setting the attribute value with `SessionHolder.setAttribute (name, value)`, you can retrieve its attribute value in the next request in the same session.
+By setting the attribute value with `SessionHolder.setAttribute(name, value)`, you can retrieve its attribute value in the next request in the same session.
