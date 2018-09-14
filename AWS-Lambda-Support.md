@@ -16,7 +16,7 @@ This is the setting required to run the test with API Gateway and Lambda Functio
 cek.verifier.signature.enabled: false
 ```
 
-From the Clova Developer Center, set to `true` when testing from a Clova device.
+**From the Clova Developer Center, set to `true` when testing from a Clova device.**
 
 ## AWS
 
