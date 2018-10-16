@@ -43,7 +43,7 @@ The parameters that can be specified in the handler method are as follows.
 |---|---|---|---|---|
 | Context<br>(extends `ContextProperty`) | `@ContextValue`<br>(optional) | supported | supported | supported |
 | Slot | `@SlotValue`<br>(required) | supported | not supported | supported |
-| Event Payload<br>(extends `Payload`) | - | supported | supported | - |
+| Event Payload<br>(extends `Payload`) | - | not supported | supported | - |
 | Session Attribute | `@SessionValue`<br>(required) | supported | supported<br>(conditional) | supported |
 | Session<br>(`CEKRequestMessage.Session`) | - | - | - | - |
 | `SessionHolder` | - | - | - | - |
