@@ -28,7 +28,7 @@ Create API Gateway resource as a proxy resource.
 
 Create a Lambda Function.
 
-Upload `[echo-lambda`](../tree/master/samples/echo-lambda) as a function package.
+Upload [`echo-lambda`](../tree/master/samples/echo-lambda) as a function package.
 
 ```bash
 $ ./mvnw clean package -Plambda -f samples/echo-lambda/pom.xml 
